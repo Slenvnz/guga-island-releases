@@ -15,4 +15,3 @@ Truy cập mục **[Releases](https://github.com/Slenvnz/guga-island-releases/re
 ## Cách sử dụng & nâng cấp
 
 - Nhấp đúp Guga Island.exe để chạy trực tiếp, không cần cài đặt.
-- Dữ liệu cá nhân và cài đặt được lưu cố định tại %LOCALAPPDATA%\GugaIsland nên được giữ nguyên hoàn toàn khi bạn thay thế bằng bản Guga Island.exe mới hơn.
